@@ -1,16 +1,75 @@
-# React + Vite
+# 🏆 Sportify – Sports Tournament Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Sportify is a web-based sports tournament management system built using React.js. It provides a user-friendly platform to organize sports tournaments, manage player registrations, fixtures, scores, and tournament progress efficiently.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Sports tournament management
+- Player registration and management
+- Tournament organization
+- Fixture and match management
+- Score tracking
+- User-friendly interface
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Git & GitHub
 
-## Expanding the Oxlint configuration
+## 💻 Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/mohammedsameermf/Sportify.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Sportify
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## 📂 Project Structure
+
+```text
+Sportify/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## 👨‍💻 Developer
+
+**Mohammed Sameer M F**
+
+GitHub: https://github.com/mohammedsameermf
+
+---
+
+Developed as a sports tournament management project using React.js.
