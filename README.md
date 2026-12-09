@@ -67,6 +67,7 @@ Sportify/
 ## 👨‍💻 Developer
 
 **Mohammed Sameer M F**
+**Madhumitha s**
 
 GitHub: https://github.com/mohammedsameermf
 
